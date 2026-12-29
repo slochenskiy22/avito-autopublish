@@ -1,0 +1,16 @@
+{
+  "id": "tires-001",
+  "active": false,
+  "title": "Зимние шины 205/55 R16 Nokian",
+  "description": "Описание...",
+  "price": 15000,
+  "brand": "Nokian",
+  "model": "Hakkapeliitta R3",
+  "width": 205,
+  "aspect_ratio": 55,
+  "rim_diameter": 16,
+  "tire_type": "Зимние нешипованные",
+  "quantity": 4,
+  "condition": "Б/у",
+  "images": ["tires-001.jpg"]
+}
